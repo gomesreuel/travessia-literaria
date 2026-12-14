@@ -1,4 +1,4 @@
-const CACHE_NAME = "travessia-literaria-v1";
+const CACHE_NAME = "travessia-literaria-v2";
 const ASSETS = [
   "./",
   "./index.html",
