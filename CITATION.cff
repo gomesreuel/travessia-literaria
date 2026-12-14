@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se usar este aplicativo, cite-o assim."
+title: "Travessia Literária: trilha gamificada de literatura no estilo ENEM para o 3º ano do Ensino Médio"
+type: software
+authors:
+  - family-names: "Silva"
+    given-names: "Reuel Gomes da"
+    email: "reuel.aulas@gmail.com"
+license: MIT
+url: "https://gomesreuel.github.io/travessia-literaria/"
+repository-code: "https://github.com/gomesreuel/travessia-literaria"
+version: 1.0.0
+date-released: 2026-12-14
+keywords:
+  - literatura
+  - língua portuguesa
+  - ENEM
+  - gamificação
+  - ensino médio
+  - jogo educativo
